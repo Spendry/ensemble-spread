@@ -9,3 +9,5 @@ Thumbs.db
 # Temp
 *.tmp
 *.log
+# the run logs behind the paper are published
+!results/*.log

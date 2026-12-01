@@ -1,0 +1,31 @@
+RICH_full       w=   8 trMSE=0.0144 HOLE=0.7409 insup=0.1117 drift=60.176 [9s]
+RICH_full       w=  16 trMSE=0.0030 HOLE=0.4549 insup=0.0244 drift=37.823 [16s]
+RICH_full       w=  32 trMSE=0.0036 HOLE=0.2647 insup=0.0442 drift=36.200 [24s]
+RICH_full       w=  64 trMSE=0.0032 HOLE=0.3487 insup=0.0369 drift=12.257 [34s]
+RICH_full       w= 128 trMSE=0.0031 HOLE=0.1783 insup=0.0326 drift=2.168 [48s]
+RICH_full       w= 256 trMSE=0.0035 HOLE=0.0955 insup=0.0382 drift=2.727 [77s]
+RICH_sameinit   w=   8 trMSE=0.0035 HOLE=0.0737 insup=0.0140 [84s]
+RICH_sameinit   w=  16 trMSE=0.0036 HOLE=0.3120 insup=0.0143 [91s]
+RICH_sameinit   w=  32 trMSE=0.0033 HOLE=0.0591 insup=0.0292 [99s]
+RICH_sameinit   w=  64 trMSE=0.0030 HOLE=0.1591 insup=0.0264 [108s]
+RICH_sameinit   w= 128 trMSE=0.0031 HOLE=0.0702 insup=0.0273 [121s]
+RICH_sameinit   w= 256 trMSE=0.0034 HOLE=0.0765 insup=0.0278 [150s]
+RICH_sameorder  w=   8 trMSE=0.0038 HOLE=0.6431 insup=0.0359 [158s]
+RICH_sameorder  w=  16 trMSE=0.0029 HOLE=0.3760 insup=0.0204 [166s]
+RICH_sameorder  w=  32 trMSE=0.0034 HOLE=0.1950 insup=0.0318 [174s]
+RICH_sameorder  w=  64 trMSE=0.0040 HOLE=0.3940 insup=0.0447 [185s]
+RICH_sameorder  w= 128 trMSE=0.0030 HOLE=0.1805 insup=0.0228 [200s]
+RICH_sameorder  w= 256 trMSE=0.0032 HOLE=0.1029 insup=0.0190 [231s]
+LAZY_frozen     w=   8 trMSE=0.4698 HOLE=0.1643 insup=0.0457 [235s]
+LAZY_frozen     w=  16 trMSE=0.4435 HOLE=0.0912 insup=0.0530 [239s]
+LAZY_frozen     w=  32 trMSE=0.4032 HOLE=0.1294 insup=0.0595 [243s]
+LAZY_frozen     w=  64 trMSE=0.3778 HOLE=0.1007 insup=0.0353 [249s]
+LAZY_frozen     w= 128 trMSE=0.2785 HOLE=0.1624 insup=0.0392 [256s]
+LAZY_frozen     w= 256 trMSE=0.1830 HOLE=0.2168 insup=0.0687 [269s]
+
+SCALING FITS  hole_div ~ a + b*w^(-alpha), and pure power law exponent
+  RICH_full       power-law alpha=0.527 | floor a=0.0887 exponent=0.714
+  RICH_sameinit   power-law alpha=0.136 | floor a=-203.8072 exponent=0.000
+  RICH_sameorder  power-law alpha=0.439 | floor a=0.1621 exponent=1.009
+  LAZY_frozen     power-law alpha=-0.118 | floor a=256.6822 exponent=0.000
+done 270.03244256973267

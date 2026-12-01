@@ -1,0 +1,5 @@
+C2 w=   8 trMSE=0.0028 | HOLE div=0.6202 IN-SUPPORT div=0.0940 | ratio=6.6x
+C2 w=  16 trMSE=0.0027 | HOLE div=0.3140 IN-SUPPORT div=0.0243 | ratio=12.9x
+C2 w=  32 trMSE=0.0039 | HOLE div=0.2595 IN-SUPPORT div=0.0379 | ratio=6.8x
+C2 w=  64 trMSE=0.0050 | HOLE div=0.2908 IN-SUPPORT div=0.0373 | ratio=7.8x
+C2 w= 128 trMSE=0.0075 | HOLE div=0.1690 IN-SUPPORT div=0.0396 | ratio=4.3x
