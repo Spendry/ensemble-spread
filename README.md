@@ -27,4 +27,4 @@ Original run: CPU, single container, PyTorch, July 26 2026. Widths, seed counts,
 
 ## Credit and license
 
-Framing and mechanism: Sammuel Pendry. Formalization, code, and the four failure-ledger entries: Claude (Anthropic). The empirical Bayes reading, the collapse phenomenon, and the neural-tangent-kernel results are borrowed and cited in the paper, not claimed. CC BY 4.0.
+Framing and mechanism: S. Pendry. Formalization, code, and the four failure-ledger entries: Claude (Anthropic). The empirical Bayes reading, the collapse phenomenon, and the neural-tangent-kernel results are borrowed and cited in the paper, not claimed. CC BY 4.0.
