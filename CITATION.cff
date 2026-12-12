@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: software
+title: "Ensemble Spread Is Not Posterior Uncertainty"
+abstract: "A width-invariance test showing deep-ensemble spread collapses 7.7x while the correct Bayesian posterior under each width's implicit prior holds flat. Bridges two published papers. Code + results."
+authors:
+  - family-names: "Pendry"
+    given-names: "S."
+    orcid: "https://orcid.org/0009-0007-3989-0951"
+repository-code: "https://github.com/Spendry/ensemble-spread"
+license:
+  - Apache-2.0
+  - CC-BY-4.0
+keywords:
+  - "bayesian-inference"
+  - "deep-ensembles"
+  - "neural-networks"
+  - "reproducible-research"
+  - "uncertainty-quantification"
